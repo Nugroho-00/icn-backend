@@ -1,0 +1,36 @@
+version: "3.8"
+
+services:
+  backend-dev:
+    container_name: task-board-backend-dev
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+      args:
+        - NODE_ENV=development
+    image: task-board-backend:dev
+    ports:
+      - "${PORT:-8800}:8800"
+      - "9229:9229" # Debug port
+    env_file:
+      - .env
+    environment:
+      - NODE_ENV=development
+      - PORT=8800
+    volumes:
+      - .:/app
+      - /app/node_modules
+      - /app/dist
+    command: npm run start:dev
+    restart: unless-stopped
+    networks:
+      - task-board-network-dev
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+networks:
+  task-board-network-dev:
+    driver: bridge

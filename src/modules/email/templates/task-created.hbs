@@ -1,0 +1,294 @@
+<html>
+  <head>
+    <meta charset='UTF-8' />
+    <meta name='viewport' content='width=device-width, initial-scale=1.0' />
+  </head>
+  <body
+    style="margin: 0; padding: 0; background-color: #f5f5f5; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;"
+  >
+    <table
+      width='100%'
+      cellpadding='0'
+      cellspacing='0'
+      border='0'
+      style='background-color: #f5f5f5; padding: 40px 0;'
+    >
+      <tr>
+        <td align='center'>
+          <!-- Main Container -->
+          <table
+            width='600'
+            cellpadding='0'
+            cellspacing='0'
+            border='0'
+            style='background-color: #ffffff; border: 1px solid #e5e5e5; border-radius: 8px; overflow: hidden;'
+          >
+
+            <!-- Header -->
+            <tr>
+              <td style='background-color: #000000; padding: 40px 30px; text-align: center;'>
+                <table width='100%' cellpadding='0' cellspacing='0' border='0'>
+                  <tr>
+                    <td align='center'>
+                      <div
+                        style='width: 48px; height: 48px; background-color: #ffffff; border-radius: 8px; margin: 0 auto 16px; display: inline-block; line-height: 48px; text-align: center; font-size: 24px;'
+                      >
+                        ✓
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      style='color: #ffffff; font-size: 24px; font-weight: 600; padding-bottom: 8px;'
+                    >
+                      Task Baru Dibuat
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style='color: #a3a3a3; font-size: 14px;'>
+                      Tugas baru menunggu perhatian Anda
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Content -->
+            <tr>
+              <td style='padding: 40px 30px;'>
+
+                <!-- Greeting -->
+                <table width='100%' cellpadding='0' cellspacing='0' border='0'>
+                  <tr>
+                    <td
+                      style='color: #737373; font-size: 15px; line-height: 1.6; padding-bottom: 24px;'
+                    >
+                      Halo!<br /><br />
+                      Sebuah task baru telah ditambahkan ke task board Anda. Berikut detailnya:
+                    </td>
+                  </tr>
+                </table>
+
+                <!-- Task Card -->
+                <table
+                  width='100%'
+                  cellpadding='0'
+                  cellspacing='0'
+                  border='0'
+                  style='background-color: #fafafa; border: 1px solid #e5e5e5; border-radius: 8px; margin: 24px 0;'
+                >
+
+                  <!-- Task Title -->
+                  <tr>
+                    <td style='padding: 24px 24px 20px 24px; border-bottom: 1px solid #e5e5e5;'>
+                      <table width='100%' cellpadding='0' cellspacing='0' border='0'>
+                        <tr>
+                          <td style='font-size: 18px; font-weight: 600; color: #000000;'>
+                            {{title}}
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+
+                  <!-- Details -->
+                  <tr>
+                    <td style='padding: 20px 24px;'>
+
+                      <!-- Description -->
+                      <table
+                        width='100%'
+                        cellpadding='0'
+                        cellspacing='0'
+                        border='0'
+                        style='background-color: #ffffff; border: 1px solid #f5f5f5; border-radius: 6px; margin-bottom: 12px;'
+                      >
+                        <tr>
+                          <td width='50' style='padding: 16px 0 16px 16px; vertical-align: top;'>
+                            <div
+                              style='width: 36px; height: 36px; background-color: #000000; border-radius: 6px; text-align: center; line-height: 36px; color: #ffffff; font-size: 16px;'
+                            >
+                              ≡
+                            </div>
+                          </td>
+                          <td style='padding: 16px 16px 16px 8px; vertical-align: top;'>
+                            <div
+                              style='font-size: 11px; color: #737373; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; font-weight: 500;'
+                            >
+                              Deskripsi
+                            </div>
+                            <div style='font-size: 14px; color: #171717; line-height: 1.5;'>
+                              {{description}}
+                            </div>
+                          </td>
+                        </tr>
+                      </table>
+
+                      <!-- Status -->
+                      <table
+                        width='100%'
+                        cellpadding='0'
+                        cellspacing='0'
+                        border='0'
+                        style='background-color: #ffffff; border: 1px solid #f5f5f5; border-radius: 6px; margin-bottom: 12px;'
+                      >
+                        <tr>
+                          <td width='50' style='padding: 16px 0 16px 16px; vertical-align: top;'>
+                            <div
+                              style='width: 36px; height: 36px; background-color: #000000; border-radius: 6px; text-align: center; line-height: 36px; color: #ffffff; font-size: 16px;'
+                            >
+                              ●
+                            </div>
+                          </td>
+                          <td style='padding: 16px 16px 16px 8px; vertical-align: top;'>
+                            <div
+                              style='font-size: 11px; color: #737373; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; font-weight: 500;'
+                            >
+                              Status
+                            </div>
+                            <div
+                              style='display: inline-block; background-color: #000000; color: #ffffff; padding: 5px 12px; border-radius: 6px; font-size: 13px; font-weight: 500;'
+                            >
+                              {{status}}
+                            </div>
+                          </td>
+                        </tr>
+                      </table>
+
+                      <!-- Deadline (conditional) -->
+                      {{#if dueDate}}
+                        <table
+                          width='100%'
+                          cellpadding='0'
+                          cellspacing='0'
+                          border='0'
+                          style='background-color: #ffffff; border: 1px solid #f5f5f5; border-radius: 6px; margin-bottom: 12px;'
+                        >
+                          <tr>
+                            <td width='50' style='padding: 16px 0 16px 16px; vertical-align: top;'>
+                              <div
+                                style='width: 36px; height: 36px; background-color: #000000; border-radius: 6px; text-align: center; line-height: 36px; color: #ffffff; font-size: 16px;'
+                              >
+                                📅
+                              </div>
+                            </td>
+                            <td style='padding: 16px 16px 16px 8px; vertical-align: top;'>
+                              <div
+                                style='font-size: 11px; color: #737373; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; font-weight: 500;'
+                              >
+                                Deadline
+                              </div>
+                              <div style='font-size: 14px; color: #171717; line-height: 1.5;'>
+                                {{dueDate}}
+                              </div>
+                            </td>
+                          </tr>
+                        </table>
+                      {{/if}}
+
+                      <!-- Divider -->
+                      <table width='100%' cellpadding='0' cellspacing='0' border='0'>
+                        <tr>
+                          <td style='padding: 8px 0;'>
+                            <div style='height: 1px; background-color: #e5e5e5;'></div>
+                          </td>
+                        </tr>
+                      </table>
+
+                      <!-- Created At -->
+                      <table
+                        width='100%'
+                        cellpadding='0'
+                        cellspacing='0'
+                        border='0'
+                        style='background-color: #ffffff; border: 1px solid #f5f5f5; border-radius: 6px;'
+                      >
+                        <tr>
+                          <td width='50' style='padding: 16px 0 16px 16px; vertical-align: top;'>
+                            <div
+                              style='width: 36px; height: 36px; background-color: #000000; border-radius: 6px; text-align: center; line-height: 36px; color: #ffffff; font-size: 16px;'
+                            >
+                              🕐
+                            </div>
+                          </td>
+                          <td style='padding: 16px 16px 16px 8px; vertical-align: top;'>
+                            <div
+                              style='font-size: 11px; color: #737373; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; font-weight: 500;'
+                            >
+                              Dibuat Pada
+                            </div>
+                            <div style='font-size: 14px; color: #171717; line-height: 1.5;'>
+                              {{createdAt}}
+                            </div>
+                          </td>
+                        </tr>
+                      </table>
+
+                    </td>
+                  </tr>
+                </table>
+
+                <!-- CTA Button -->
+                <table width='100%' cellpadding='0' cellspacing='0' border='0'>
+                  <tr>
+                    <td align='center' style='padding: 32px 0 24px 0;'>
+                      <table cellpadding='0' cellspacing='0' border='0'>
+                        <tr>
+                          <td align='center' style='background-color: #000000; border-radius: 6px;'>
+                            <a
+                              href='#'
+                              style='display: inline-block; padding: 12px 30px; color: #ffffff; text-decoration: none; font-weight: 500; font-size: 14px;'
+                            >
+                              Lihat Task Board
+                            </a>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+
+                <!-- Motivational Text -->
+                <table width='100%' cellpadding='0' cellspacing='0' border='0'>
+                  <tr>
+                    <td
+                      align='center'
+                      style='background-color: #fafafa; border: 1px solid #f5f5f5; border-radius: 6px; padding: 16px; color: #737373; font-size: 14px;'
+                    >
+                      Tetap produktif dan selesaikan task Anda!
+                    </td>
+                  </tr>
+                </table>
+
+              </td>
+            </tr>
+
+            <!-- Footer -->
+            <tr>
+              <td
+                style='background-color: #fafafa; border-top: 1px solid #e5e5e5; padding: 24px 30px; text-align: center;'
+              >
+                <table width='100%' cellpadding='0' cellspacing='0' border='0'>
+                  <tr>
+                    <td style='color: #737373; font-size: 13px; line-height: 1.5;'>
+                      Email ini dikirim dari
+                      <strong style='color: #000000;'>Task Board App</strong>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      style='color: #737373; font-size: 13px; line-height: 1.5; padding-top: 4px;'
+                    >
+                      Kelola task Anda dengan lebih efisien
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
