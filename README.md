@@ -1458,14 +1458,14 @@ SOFTWARE.
 
 **Author**: Satrio Nugroho
 
-**Project Repository**: [taskboard-backend](https://github.com/Nugroho-00/taskboard-backend)
+**Project Repository**: [icn-backend](https://github.com/Nugroho-00/icn-backend)
 
 ### Getting Help
 
 Jika ada pertanyaan atau issues:
 
 1. Check [Documentation](#-daftar-isi)
-2. Browse [Issues](https://github.com/Nugroho-00/taskboard-backend/issues)
+2. Browse [Issues](https://github.com/Nugroho-00/icn-backend/issues)
 3. Create new issue dengan:
    - Clear title
    - Detailed description
